@@ -5,10 +5,10 @@
 Summary:	Additional themes for Xfce desktop environment
 Name:		gtk-xfce-engine
 Version:	3.2.0
-Release:	1
+Release:	2
 License:	GPLv3
 Group:		Graphical desktop/Xfce
-Url:		https://www.xfce.org
+Url:		https://www.xfce.org/
 Source0:	http://archive.xfce.org/src/xfce/gtk-xfce-engine/%{url_ver}/%{name}-%{version}.tar.bz2
 BuildRequires:	autoconf
 BuildRequires:	automake
